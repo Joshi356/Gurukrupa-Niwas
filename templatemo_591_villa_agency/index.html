@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <title>Gurukripa Niwas, Sion | Rajmata DEVELOPERS LLP</title>
+  <meta name="description"
+    content="Gurukripa Niwas is an elegant 17-storied residential tower offering a perfect blend of serenity, style, and city convenience in Sion East, Mumbai. Designed for modern urban families, this iconic tower offers 1, 2 & 3 BHK lifestyle homes, each thoughtfully crafted to provide peace, privacy, and luxury in one place.">
+  <meta name="keywords"
+    content="Gurukripa Niwas, Sion, Rajmata DEVELOPERS LLP, 1 BHK, 2 BHK, 3 BHK, apartments, Mumbai, residential tower, lifestyle homes, modern living, city convenience">
+  <meta name="author" content="Rajmata DEVELOPERS LLP">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+   <!--aos link-->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- icons -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+  <!-- Additional CSS Files -->
+  <link rel="stylesheet" href="assets/css/templatemo-villa-agency.css">
+  <link rel="stylesheet" href="assets/css/owl.css">
+  <link rel="stylesheet" href="assets/css/animate.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+  <!-- no follow, no index -->
+</head>
+
+<body>
+
+  <a href="https://api.whatsapp.com/send/?phone=919326447155" class="float bounce" target="_blank">
+    <i class="fa fa-whatsapp my-float"></i>
+  </a>
+
+
+  <style>
+    .float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 40px;
+      right: 40px;
+      background-color: #25d366;
+      color: #b32929;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 3px #999;
+      z-index: 100;
+    }
+
+    .my-float {
+      margin-top: 16px;
+    }
+
+    .bounce {
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      25%,
+      50%,
+      75%,
+      100% {
+        transform: translateY(0);
+      }
+
+      40% {
+        transform: translateY(-20px);
+      }
+
+      60% {
+        transform: translateY(-12px);
+      }
+    }
+
+
+
+<!----carousel and gallery --->
+
+.amenities {
+    padding: 40px 20px;
+    background-color: #964f4f;
+}
+
+.amenities h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #9c1414;
+}
+
+.amenities p{
+  
+  color: black;
+  text-align: center;
+
+}
+
+/* Carousel-style scroll */
+.amenities-carousel {
+    display: flex;
+    overflow-x: scroll;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding: 10px;
+}
+
+.amenities-carousel::-webkit-scrollbar {
+    display: none; /* Hide scrollbar */
+}
+
+/* Each Amenity Card */
+.amenity-item {
+    min-width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(184, 180, 180, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.amenity-item:hover {
+    transform: scale(1.1);
+    background-color: #ab182b;
+    color: #fff;
+    z-index: 2;
+}
+
+.amenity-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.amenity-label {
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: 500;
+    background-color: inherit;
+    border-radius: 0 0 12px 12px;
+}
+
+/*carousel button*/
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.carousel-btn.left {
+    left: 10px;
+}
+
+.carousel-btn.right {
+    right: 10px;
+}
+
+
+/* gallery */
+.gallery {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.gallery p{
+  color:black;
+  text-align: center;
+}
+
+.gallery h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  color:  #9c1414;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-card {
+  background: white;
+  border:2px solid bisque;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: scale(1.03);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+  
+  </style>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- <div class="sub-header">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-8">
+          <ul class="info">
+            <li><i class="fa fa-envelope"></i> info@gurukripaniwas.com</li>
+            <li><i class="fa fa-map-o"></i> Sion West, Mumbai, Maharashtra 400022</li>
+          </ul>
+        </div>
+         <div class="col-lg-4 col-md-4">
+          <ul class="social-links">
+            <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+            <li><a href="https://x.com/minthu" target="_blank"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+          </ul>
+        </div> 
+      </div>
+    </div>
+  </div> -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- ***** Logo Start ***** -->
+            <a href="index.html" class="logo">
+              <img src="assets/images/guru/RAJMATA.png" alt="Gurukripa Niwas Logo" width="100%"
+                style="max-width: 80px; padding-top: 5px;">
+              <!-- <h5>Gurukripa</h5> -->
+            </a>
+            <!-- ***** Logo End ***** -->
+            <!-- ***** Menu Start ***** -->
+            <ul class="nav">
+              <li><a href="#" class="active">Home</a></li>
+              <li><a href="#Property">Properties</a></li>
+              <li><a href="#details">Property Details</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+              <li><a href="/assets/pdf/GurukripaNiwasSion.pdf" target="_blank"><i class="fa fa-download"></i> Get Floor
+                  Plan</a></li>
+            </ul>
+            <a class='menu-trigger'>
+              <span>Menu</span>
+            </a>
+            <!-- ***** Menu End ***** -->
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div class="main-banner">
+    <div class="owl-carousel owl-banner">
+      <div class="item item-1">
+        <div class="header-text">
+          <span class="category">Gurukripa Niwas, <em>Sion</em></span>
+          
+          <h2 id="myHeading">Lifestyle Living in the Heart of Sion</h2>
+
+
+        </div>
+      </div>
+      <div class="item item-2">
+        <div class="header-text">
+          <span class="category">Dream Home <em>Awaits</em></span>
+          <h2>Smart Homes with Smart Connectivity</h2>
+        </div>
+      </div>
+      <div class="item item-3">
+        <div class="header-text">
+          <span class="category">Future-ready, <em>Sion</em></span>
+          <h2>Elegant Living Meets Sustainable Design</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="featured section" id="Property">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4">
+          <div>
+            <img src="assets/images/guru/sample.jpeg" alt="" style="padding-bottom: 20px;">
+            <img src="assets/images/guru/gurukripa.jpeg" alt="" style="width: 30%;">
+            <!-- <img src="assets/images/guru/gurukripa.jpeg" alt="" style="width: 50%;"> -->
+            <!-- number and description -->
+            <h4>P51900005246</h4>
+            <p>Project is RERA-registered</p>
+            <p><i>By Rajmata Developers LLP</i></p>
+            <!-- <a href=" property-details.html"><img src="assets/images/featured-icon.png" alt=""
+              style="max-width: 60px; padding: 0px;"></a> -->
+          </div>
+        </div>
+        <div class="col-lg-5" >
+          <div class="section-heading" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+            <h6>Gurukripa Niwas</h6>
+            <h2>Modern Living &amp; Traditional Touch</h2>
+            <!-- description -->
+            <!-- Gurukripa Niwas is an elegant 17-storied residential tower offering a perfect blend of serenity, style, and city convenience in Sion East, Mumbai. Designed for modern urban families, this iconic tower offers 1, 2 & 3 BHK lifestyle homes, each thoughtfully crafted to provide peace, privacy, and luxury in one place.
+Located at the intersection of Central, Western, and Harbour lines, Gurukripa Niwas ensures seamless connectivity to all parts of Mumbai. Whether it’s your daily commute, weekend shopping spree, or international travel, everything is just minutes away. -->
+
+            <p>Gurukripa Niwas is an elegant 17-storied residential tower offering a perfect blend of serenity, style,
+              and
+              city convenience in Sion East, Mumbai. Designed for modern urban families, this iconic tower offers 1, 2 &
+              3
+              BHK lifestyle homes, each thoughtfully crafted to provide peace, privacy, and luxury in one place.
+              </br></br>
+              Located at the intersection of Central, Western, and Harbour lines, Gurukripa Niwas ensures seamless
+              connectivity to all parts of Mumbai. Whether it’s your daily commute, weekend shopping spree, or
+              international travel, everything is just minutes away.</p>
+
+          </div>
+
+        </div>
+
+
+  
+
+        <!-- <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                  aria-expanded="true" aria-controls="collapseOne">
+                  Best useful links ?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Get <strong>the best villa</strong> website template in HTML CSS and Bootstrap for your business.
+                  TemplateMo provides you the <a href="https://www.google.com/search?q=best+free+css+templates"
+                    target="_blank">best free CSS templates</a> in the world. Please tell your friends about it.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  How does this work ?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Dolor <strong>almesit amet</strong>, consectetur adipiscing elit, sed doesn't eiusmod tempor
+                  incididunt ut labore consectetur <code>adipiscing</code> elit, sed do eiusmod tempor incididunt ut
+                  labore et dolore magna aliqua.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Why is Villa Agency the best ?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Dolor <strong>almesit amet</strong>, consectetur adipiscing elit, sed doesn't eiusmod tempor
+                  incididunt ut labore consectetur <code>adipiscing</code> elit, sed do eiusmod tempor incididunt ut
+                  labore et dolore magna aliqua.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+        <div class="col-lg-3">
+          <div class="info-table" div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+            <ul>
+              <li>
+                <i class="fa fa-building-o" style="max-width: 52px;"></i>
+                <h4>17-storied<br><span>Elegant Tower</span></h4>
+              </li>
+              <li>
+                <i class="fa fa-car" style="max-width: 52px;"></i>
+                <h4>Parking<br><span>Mechanical</span></h4>
+              </li>
+              <li>
+                <i class="fa fa-bed" style="max-width: 52px;"></i>
+                <h4>1, 2 & 3 BHK<br><span>Apartments + Jodi</span></h4>
+              </li>
+              <li>
+                <i class="fa fa-map-signs" style="max-width: 52px;"></i>
+                <h4>Well-connected<br><span>& peaceful neighborhood</span></h4>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- carousel -->
+
+
+          <section class="amenities" id="amenities">
+  <h2>Amenities</h2>
+  <p >This is only for Representation Purpose </p>
+  <div class="amenities-carousel" data-aos="fade-righst"
+     data-aos-offset="200"
+     data-aos-easing="ease-in-sine">
+    <div class="amenity-item">
+      <img src="imgs/yoav-aziz-cYv41_OYUBA-unsplash.jpg" alt="Decorative double height entrence lobby" />
+      <div class="amenity-label">Sky Garden</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/elevator.jpg" alt="2 High speed automatic elevators with reputed brands" />
+      <div class="amenity-label">2 High speed automatic elevators</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/gymnasium.jpg" alt="Well equipped Gymnasium" />
+      <div class="amenity-label">Well equipped Gymnasium</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/yoga room.jpg" alt="Yoga room" />
+      <div class="amenity-label">Yoga Room</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/tile-merchant-ireland-yP02OVtq-Ig-unsplash.jpg" alt="Terrace Garden " />
+      <div class="amenity-label">Terrace Garden </div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/istockphoto-1438980338-612x612.webp" alt="Security and visitors management system" />
+      <div class="amenity-label">Security and visitors management system</div>
+    </div>
+     <div class="amenity-item">
+      <img src="imgs/caspar-rae-vu3pOspbvN0-unsplash.jpg" alt="Solar pannel for electricity" />
+      <div class="amenity-label">Solar pannel for electricity</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/parksign.png" alt="Solar pannel for electricity" />
+      <div class="amenity-label">car parking stackable provision</div>
+    </div>
+    <div class="amenity-item">
+      <img src="imgs/paints.jpeg" alt="Solar pannel for electricity" />
+      <div class="amenity-label">texture paint</div>
+    </div>
+    <button class="carousel-btn left" onclick="scrollAmenities(-300)">&#10094;</button>
+<button class="carousel-btn right" onclick="scrollAmenities(300)">&#10095;</button>
+
+  </div>
+</section>
+ <!-- Gallery -->
+<section class="gallery" id="gallery" data-aos="fade-up" data-aos-duration="3000>
+  <div class="container" >
+    <h2>Gurukripa Niwas Gallery</h2>
+    <p>This is Actual flat images</p>
+    <div class="gallery-grid">
+      <div class="gallery-card"><img src="imgs/ss1.PNG" alt="Gallery 1" /></div>
+      <div class="gallery-card"><img src="imgs/ss2.PNG" alt="Gallery 2" /></div>
+      <div class="gallery-card"><img src="imgs/ss3.PNG" alt="Gallery 3" /></div>
+      <div class="gallery-card"><img src="imgs/ss4.PNG" alt="Gallery 4" /></div>
+      <div class="gallery-card"><img src="imgs/ss5.PNG" alt="Gallery 5" /></div>
+      <div class="gallery-card"><img src="imgs/ss6.PNG" alt="Gallery 6" /></div>
+      <div class="gallery-card"><img src="imgs/ss7.PNG" alt="Gallery 7" /></div>
+      <div class="gallery-card"><img src="imgs/ss8.PNG" alt="Gallery 8" /></div>
+      
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+  <div class="video section" data-aos="fade-up"
+     data-aos-duration="3000">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 offset-lg-12">
+          <div class="section-heading text-center">
+            <h6>Actual Sample Flat</h6>
+            <h2>Invest in peace, comfort, and timeless value.</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="video-content"  data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 offset-lg-12">
+          <div class="video-frame">
+            <!-- video from files, play on tap, assets/video/IMG_7447.mov -->
+            <!-- <video width="100%" height="100%" preload="none" poster="/assets/images/guru/sample.jpeg" controls muted
+              loop>
+              <source src="assets/video/IMG_7447.mov" type="video/mp4">
+              Your browser does not support the video tag.
+            </video> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+
+
+
+
+
+  <!-- <div class="fun-facts">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="wrapper">
+            <div class="row">
+              <div class="col-lg-4">
+                <div class="counter">
+                  <h2 class="timer count-title count-number" data-to="34" data-speed="1000"></h2>
+                   <p class="count-text ">Buildings<br>Finished Now</p>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="counter">
+                  <h2 class="timer count-title count-number" data-to="12" data-speed="1000"></h2>
+                  <p class="count-text ">Years<br>Experience</p>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="counter">
+                  <h2 class="timer count-title count-number" data-to="24" data-speed="1000"></h2>
+                  <p class="count-text ">Awwards<br>Won 2023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> -->
+
+  <div class="section best-deal" id="details"  div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+    <div class="container" data-aos="fade-right">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading">
+            <h6>Project Highlights</h6>
+            <h2>Everything is just minutes away.</h2>
+          </div>
+        </div>
+        <div class="col-lg-12">
+          <div class="tabs-content">
+            <div class="row">
+              <div class="nav-wrapper ">
+                <ul class="nav nav-tabs" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="appartment-tab" data-bs-toggle="tab"
+                      data-bs-target="#appartment" type="button" role="tab" aria-controls="appartment"
+                      aria-selected="true">Why Gurukripa</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="villa-tab" data-bs-toggle="tab" data-bs-target="#villa" type="button"
+                      role="tab" aria-controls="villa" aria-selected="false">About Builder</button>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="appartment" role="tabpanel" aria-labelledby="appartment-tab">
+                  <div class="row">
+                    <div class="col-lg-4">
+                      <div class="info-table">
+                        <ul>
+                          <li><span>Sion Circle <i class="fa fa-circle-o"></i></span> 2 mins (350m)</li>
+                          <li><span>Moviemax <i class="fa fa-film"></i></span> 2 minutes (300m)</li>
+                          <li><span>Fish Market <i class="fa fa-map-signs"></i></span> 2 minutes (260m)</li>
+                          <li><span>Sion Fort <i class="fa fa-map-marker"></i></span> 2 minutes (500m)</li>
+                          <li><span>Sion Station <i class="fa fa-flag-o"></i></span> 6 minutes (1.5km)</li>
+                          <li><span>GTB Nagar Station <i class="fa fa-flag-o"></i></span> 5 minutes (1km)</li>
+                          <li><span>Sion Hospital <i class="	fa fa-heartbeat"></i></span> 5 minutes (1.4km)</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="col-lg-5">
+                      <img src="assets/images/guru/areasion.png" alt="">
+                    </div>
+                    <div class="col-lg-3">
+                      <h4>Gurukripa Niwas, Sion</h4>
+                      <p>Gurukripa Niwas is where comfort meets connectivity. Near the Eastern Express
+                        Highway, this thoughtfully planned development offers walking distance access to key landmarks —
+                        just 2 minutes to Sion Circle, MovieMax, Fish Market, and the historic Sion Fort. With Sion and
+                        GTB Nagar stations only a few minutes away, daily commutes become effortless.
+
+                        </br></br>
+                        Gurukripa Niwas isn't just a home
+                        — it’s a smart lifestyle choice in the heart of Sion.
+                      </p>
+                      <!-- <div class="icon-button">
+                        <a href="tel:9326447155"><i class="fa fa-phone"></i> Schedule a visit</a>
+                      </div> -->
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="villa" role="tabpanel" aria-labelledby="villa-tab">
+                  <div class="row">
+                    <div class="col-lg-6">
+                      <img src="assets/images/guru/rdgm.png" alt="">
+                    </div>
+                    <div class=" col-lg-6">
+                      <h4>RAJMATA
+                        DEVELOPERS LLP</h4>
+                      <p>
+                        Built by Rajmata
+                        Developers LLP, known for their quality and trust, this project features modern amenities like
+                        solar-powered systems, smart parking, a gym, and a serene yoga room. Enjoy peaceful views of
+                        Sion Fort and be part of a well-connected, vibrant community.
+                        </br></br>
+                        It is a sister company of GM Arch which is established in 1969 with dedicated team of
+                        architects, urban planners, and interior designers have
+                        delivered innovative solutions to top brands like TATA, MHADA, BMC, Adani, and more.
+                      </p>
+                      <div class="icon-button">
+                        <a href="tel:919326447155"><i class="fa fa-calendar"></i> Schedule a visit</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="properties section">
+    <div class="container">
+      <div class="row" data-aos="fade-up">
+        <div class="col-lg-12 offset-lg-12">
+          <div class="section-heading text-center">
+            <h6> Flat Options</h6>
+            <h2>1, 2 & 3 BHK apartments with Jodi options available
+            </h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6" >
+          <div class="item">
+            <a href="https://wa.me/919326447155"><img src="assets/images/flat/1bhk.png" alt=""></a>
+            <span class="category">1 BHK</span>
+            <h6>₹1.97 Cr*</h6>
+            <h4><a href="https://wa.me/919326447155">Rera Carpet Area is <span>497 sq.ft.</span></a></h4>
+
+            <div class="main-button" >
+              <a href="tel:9326447155">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="item">
+            <a href="https://wa.me/919326447155"><img src="assets/images/flat/2bhk.png" alt=""></a>
+            <span class="category">2 BHK</span>
+            <h6>₹2.43 Cr*</h6>
+            <h4><a href="https://wa.me/919326447155">Rera Carpet Area is 607 sq. ft</a></h4>
+            <!-- <ul>
+              <li>Bedrooms: <span>6</span></li>
+              <li>Bathrooms: <span>5</span></li>
+              <li>Area: <span>450m2</span></li>
+              <li>Floor: <span>3</span></li>
+              <li>Parking: <span>8 spots</span></li>
+            </ul> -->
+            <div class="main-button">
+              <a href="tel:9326447155">Call Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="item">
+            <a href="https://wa.me/919326447155"><img src="assets/images/flat/3bhk.png" alt=""></a>
+            <span class="category">3 BHK + Jodi Options</span>
+            <h6>₹6.06 Cr*</h6>
+            <h4><a href="https://wa.me/919326447155">Rera Carpet Area is 1086 sq.ft.</a></h4>
+            <!-- <ul>
+              <li>Bedrooms: <span>5</span></li>
+              <li>Bathrooms: <span>4</span></li>
+              <li>Area: <span>225m2</span></li>
+              <li>Floor: <span>3</span></li>
+              <li>Parking: <span>10 spots</span></li>
+            </ul> -->
+            <div class="main-button">
+              <a href="tel:9326447155">Call Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 offset-lg-12">
+          <div class="section-heading text-center">
+            <h6>Contact Us</h6>
+            <h2>Get In Touch With Our Executives</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-content" id="contact" div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <div id="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d942.862210653654!2d72.86509276955606!3d19.043993498884646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8ce7996c0fd%3A0xc11af26af86290!2s8-44%2C%20TV%20Chidambaran%20Marg%2C%20Sion%20West%2C%20Sion%2C%20Mumbai%2C%20Maharashtra%20400022!5e0!3m2!1sen!2sin!4v1745548927407!5m2!1sen!2sin"
+              width="100%" height="500px" frameborder="0"
+              style="border:0; border-radius: 10px; box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.15);" allowfullscreen=""
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+          </div>
+        </div>
+        <div class="col-lg-5">
+
+          <div class="row container" style="margin-bottom: 20px;">
+            <a href="tel:919326447155" target="_blank">
+              <div class="item phone">
+                <i class="fa fa-phone"></i>
+                <h6>9326447155<br><span>Phone Number</span></h6>
+              </div>
+            </a>
+          </div>
+
+          <div class="row container" style="margin-bottom: 20px;">
+            <a href="https://wa.me/919326447155" target="_blank">
+              <div class="item phone">
+                <img src="assets/images/WhatsApp.svg" alt="" style="max-width: 52px;">
+                <h6>WhatsApp<br><span>Book Appointment</span></h6>
+              </div>
+            </a>
+          </div>
+
+          <div class="row container" style="margin-bottom: 20px;">
+            <a href="https://maps.app.goo.gl/Se4q4GyFC9AwHB217" target="_blank">
+              <div class="item phone">
+                <!-- <img src="assets/images/phone-icon.png" alt="" style="max-width: 52px;"> -->
+                <!-- icon -->
+                <!-- https://maps.app.goo.gl/Se4q4GyFC9AwHB217 -->
+                <i class="fa fa-map-pin"></i>
+                <h6>Chidambaran Marg<br><span>Sion West, Mumbai</span></h6>
+              </div>
+            </a>
+          </div>
+
+        </div>
+        <!-- <form id="contact-form" action="" method="post">
+            <div class="row">
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="name">Full Name</label>
+                  <input type="name" name="name" id="name" placeholder="Your Name..." autocomplete="on" required>
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="email">Email Address</label>
+                  <input type="text" name="email" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your E-mail..."
+                    required="">
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="subject">Subject</label>
+                  <input type="subject" name="subject" id="subject" placeholder="Subject..." autocomplete="on">
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="message">Message</label>
+                  <textarea name="message" id="message" placeholder="Your Message"></textarea>
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <button type="submit" id="form-submit" class="orange-button">Send Message</button>
+                </fieldset>
+              </div>
+            </div> -->
+        </form>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <div class="container section"  data-aos="fade-up" data-aos-duration="3000>
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="main-content">
+          <span class="category">Offers</span>
+          <h4>Celebrate Akshay Tritiya with Auspicious Deals!</h4>
+          <p>Book your dream home at Gurukripa Niwas this Akshay Tritiya and enjoy exclusive pricing on direct bookings.
+            A perfect time to invest in prosperity and secure your future in a well-connected, peaceful Mumbai
+            neighborhood. Offer valid for a limited period!
+          </p>
+          </br></br>
+        </div>
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                aria-expanded="true" aria-controls="collapseOne">
+                Where is Gurukripa Niwas located?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Gurukripa Niwas is located in the heart of <strong>Sion East, Mumbai</strong>, with excellent
+                connectivity to Western,
+                Central, and Harbour railway lines, and easy access to major highways.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                What types of flats are available in Gurukripa Niwas?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                We offer spacious <strong>1 BHK, 2 BHK, and 3 BHK</strong> flats, along with Jodi options for larger
+                families or luxury living.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Is the project RERA registered?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Yes, Gurukripa Niwas is a <strong>RERA-registered</strong> project ensuring full transparency and
+                trust for buyers.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item" >
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                What amenities are provided in Gurukripa Niwas?
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Residents enjoy a wide range of amenities including a gym, yoga room, terrace garden, solar power,
+                security systems, and puzzle car parking.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                Is parking available for residents?
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Yes, ample stackable puzzle parking is provided on the ground and part of the first floor.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSix">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                What is the starting price of flats in Gurukripa Niwas?
+              </button>
+            </h2>
+            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                The starting price for a 1 BHK is <strong>₹1.97 Cr*</strong> and varies based on the unit and
+                configuration. Please contact us for the latest pricing and offers.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSeven">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                How far is the nearest railway station from the project?
+              </button>
+            </h2>
+            <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Sion Railway Station is just a short walk away, making daily travel extremely convenient.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingEight">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                Is Gurukripa Niwas suitable for families?
+              </button>
+            </h2>
+            <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                Absolutely. With educational institutions, hospitals, markets, and recreational centers nearby, it's an
+                ideal choice for families.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingNine">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                What makes Gurukripa Niwas unique?
+              </button>
+            </h2>
+            <div id="collapseNine" class="accordion-collapse collapse" aria-labelledby="headingNine"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                It offers a peaceful living experience with modern architecture, uninterrupted views of Sion Fort, and
+                excellent eco-friendly features like solar panels.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTen">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                Who can I contact for more information or a site visit?
+              </button>
+            </h2>
+            <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body"  id="accordionBody" style="background-color: white; color: black; transition: background-color 0.5s, color 0.5s; padding: 20px;"></div>
+                You can reach out to:
+                <br><br>📞 Purushottam Redekar – +91 98200 32623
+                <br>📞 Rakesh Jadhav – +91 93264 47155
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <script>
+  const div = document.getElementById("accordionBody");
+
+  div.onmouseover = function () {
+    div.style.backgroundColor = "skyblue";
+    div.style.color = "white"; // ✅ change text color
+  };
+
+  div.onmouseout = function () {
+    div.style.backgroundColor = "white";
+    div.style.color = "black"; // ✅ reset text color
+  };
+</script>
+
+
+  <footer >
+    <div class="container">
+      <div class="col-lg-12 text-center">
+        <p>Copyright © 2025 Gurukripa Niwas, All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/counter.js"></script>
+  <script src="assets/js/custom.js"></script>
+
+<!----<script>
+  window.onload = function () {
+    setTimeout(function () {
+      document.getElementById("myHeading").style.color = "red";
+    }, 1000); // Delay to see the transition
+  };
+</script> ---->
+
+  <!--aos link-->
+  
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+ <script>
+  AOS.init();
+  duration:1200;
+</script>
+
+</body>
+
+</html>
